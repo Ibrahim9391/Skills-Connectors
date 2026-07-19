@@ -1,0 +1,1 @@
+"I granted the AI read-only access to my Gmail to read incoming emails, this AI only analyzes emails and never needs to send or delete them..." 

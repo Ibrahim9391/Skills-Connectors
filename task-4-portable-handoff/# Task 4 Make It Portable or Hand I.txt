@@ -1,0 +1,18 @@
+# Task 4: Make It Portable or Hand It Off
+
+## Project Description
+The goal of this project was to prove that our custom "Startup Idea Roaster" skill is a durable, portable asset that can function identically outside of its original chat/tooling environment without requiring re-explanation.
+
+## Execution Path Taken
+* **Option Chosen:** Option A — Make It Portable.
+* **Original Platform:** Grok 4.5
+* **Target Portable Platform:** Gemini
+
+## How it Was Tested and Verified
+1. **Teaching the Target AI:** A brand-new session was opened in Gemini. The raw contents of `SKILL.md` (metadata frontmatter and detailed markdown system instructions) were provided as the initial system setup prompt.
+2. **Executing the Task:** A different startup idea from the `ideabrowser` emails was provided: **AI plugs for franchises** (Servvo - pre-built MCP connectors for restaurant/salon POS, inventory, etc.).
+3. **Formatting Verification:** Without further guidance, Gemini executed the task and generated the exact 5-section markdown structure required by the skill. The resulting roast evaluated the enterprise friction of franchisee-focused SaaS sales, named correct competitors (Zapier, Olo), and ended with a clear, bolded **PIVOT** decision.
+
+## What Worked and Lessons Learned
+* **What Worked:** Markdown-based system instructions are incredibly universal. Because the skill definitions are engine-agnostic, we can instantiate the "Startup Idea Roaster" on any major model (Grok, Gemini, ChatGPT, Claude) and receive highly consistent, critically sharp outputs.
+* **Key Lesson:** Sticking to standard Markdown sections and precise bullet counts (e.g., "Exactly 3 bullet points") guarantees that cross-model formatting remains uniform across entirely different AI engines.

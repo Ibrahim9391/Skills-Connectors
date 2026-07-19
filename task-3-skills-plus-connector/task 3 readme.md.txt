@@ -1,0 +1,1 @@
+"Search my Gmail for the most recent startup idea email from ideabrowser and tell me if it is worth building."
